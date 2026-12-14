@@ -175,19 +175,6 @@ College of Engineering, Guindy — Anna University
 
 ---
 
-## 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ajitshah&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajitshah&layout=compact&theme=tokyonight&hide_border=true" height="180" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ajitshah&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
----
-
 ## 🐍 Contribution Graph
 
 <p align="center">
